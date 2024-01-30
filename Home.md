@@ -1,1 +1,1 @@
-Welcome to the LvlUp.gg wiki!
+Welcome to the Wiki of LvlUp.gg!
