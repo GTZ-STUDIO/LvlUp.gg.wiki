@@ -1,1 +1,0 @@
-Copyright - none for now.
