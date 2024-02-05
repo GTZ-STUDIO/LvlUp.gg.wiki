@@ -1,4 +1,4 @@
-# Backend set up
+# Backend Set Up
 ## Set up
 Our container has 3 images for the backend: 
 - Postgre's lastest version is binding at port 5432.
