@@ -142,3 +142,146 @@ Dropping the Blog Share Feature in Favour of the
 - Next Meeting (min 30)
  Thursday Meeting 7, Long meeting planned. To help start Sprint 2
 
+##Sprint 2 DUE Feb 20
+
+##Meeting of 2/1/2024
+
+- Goals (Min 0 ):
+  Go over requirements
+  Plan out Design more
+  Assign responsibilities
+  HandIn is Feb 20th
+
+- Features to Get Done(min 5):
+   Account Management
+   Blog Post
+
+- Design Info(min 8):
+   Django provides a location to interact with
+   3 docker images, for client, web server, database
+   Github Action to set up a pipeline?
+   Can't do anything until we learn about docker?
+
+- What to do(min15):
+   Figure out how to use Docker
+   Set up environment with Docker
+
+- Work Load(min 25):
+  Post a blog 
+  Rating System
+  Commenting
+  Deleting Blog and Comments
+  Updating Blog
+  Notifications from comments on your blogs
+  User profile/Creating an Account 
+  Login/Logout
+  Guest-Account, Limited to Viewing Only
+  Follow
+  Favorite Tab
+
+- Format Examples(min 30):
+  lvlup.gg/login
+  lvlup.gg/signup
+  lvlup.gg/home
+  lvlup.gg/user/ {username} // lvlup.gg/{username}
+  lvlup.gg/{username}
+
+
+- Todo(min 35):
+  Create a website Template and color scheme
+  Darker colors, blue
+  Nic
+  Docker videos
+  Everyone try to learn this crap
+  Django Videos
+  Zen
+
+- Meetup Sunday, 2/4/2023
+
+##Meeting of 2/4/2024
+
+- Goals (Min 0 ):
+   Ask about previous issues from group work
+   Discuss what we learned about docker
+   Properly assign tasks
+
+AWS: Set up a database with AWS
+
+- Past Experiences(min 20):
+  Not caring about issues that come up
+  If you drop the course, have a meeting explaining your part so your send off doesn't impact the group negatively
+  Show up to meetings, and show up to class to show commitment, and keep up to date
+  Team communication, make sure people understand who is doing what.
+  Have meetings a few days before due date to make sure everything is done
+  Don’t leave high complexity and high prioritization to a later date, best to get done early
+
+- Docker(Min 30):
+  Have basic understanding
+  Xin will add in related info for docker to the GitHub
+
+- Assigning(Min 40):
+  Front End: Tam and Nic
+  Back End: Xin Gabriel Zen
+
+Meet Up at 7 on 2/6/2024
+
+##Meeting of 2/6/2024
+
+- Goals (Min 0 ):
+  Discuss progress with Front End
+  Discuss progress with Database
+  Discuss progress with backend
+  Discuss what needs to be done next
+
+Add option to database, 
+
+Add date time format for sql
+
+
+
+##Meeting of 2/11/2024
+
+- Goals (Min 0 ):
+   General Check up to make sure everyone understands what's happening
+
+
+URLS SET IN STONE: (Min 10)
+/signup
+/signin
+/home
+/about
+/search
+/username
+/username/guide
+
+##Meeting of 2/18/2024
+
+- Nick (Min 1)
+  Set up frontend user sign and and sign up page
+- Xin (Min 4)
+  Set up backend sign up creation
+- Zen(Min 15)
+  Talked about stuff for backend blogs
+- Remove the data file not needed
+  Look into updating get method 
+- Gabriel and thamira went over CI requirements and what we have so far  (Min 25)
+  Auto-build.yml
+  regression-testing.yml
+  talked about reconfiguring our git repo to only have two branches , master and develop branch to stay on track with CI
+  also decided to include workflows in develop branch as well so that every time we push the code autobuild and tests are run, 
+  hence no bad code could be in major branches 
+  went over To dos for members 
+- Nick (Min 35)
+  Merge to develop branch 
+  Try to get front and backend connected 
+  Have the search bar working 
+- Xin (Min 45)
+  Going to work on settings feature and help nick with the backend 
+- Gabriel and Thamira (Min 50)
+  CI template for react Django specific auto build 
+  Adding branch rules
+  Figuring out testing plan (along with the usage of testing template)
+  Thamira will be helping Nick out with the front end as well for user profile and blog post 
+  One more practice we discussed wanted to incorporate was letting other members know periodically on discord on where each one’s progress is 
+
+Next meeting tue 7pm
