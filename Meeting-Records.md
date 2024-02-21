@@ -142,9 +142,8 @@ Dropping the Blog Share Feature in Favour of the
 - Next Meeting (min 30)
  Thursday Meeting 7, Long meeting planned. To help start Sprint 2
 
-##Sprint 2 DUE Feb 20
 
-##Meeting of 2/1/2024
+## Meeting of 2/1/2024
 
 - Goals (Min 0 ):
   Go over requirements
@@ -198,7 +197,7 @@ Dropping the Blog Share Feature in Favour of the
 
 - Meetup Sunday, 2/4/2023
 
-##Meeting of 2/4/2024
+## Meeting of 2/4/2024
 
 - Goals (Min 0 ):
    Ask about previous issues from group work
@@ -225,7 +224,7 @@ AWS: Set up a database with AWS
 
 Meet Up at 7 on 2/6/2024
 
-##Meeting of 2/6/2024
+## Meeting of 2/6/2024
 
 - Goals (Min 0 ):
   Discuss progress with Front End
@@ -239,7 +238,7 @@ Add date time format for sql
 
 
 
-##Meeting of 2/11/2024
+## Meeting of 2/11/2024
 
 - Goals (Min 0 ):
    General Check up to make sure everyone understands what's happening
@@ -254,7 +253,7 @@ URLS SET IN STONE: (Min 10)
 /username
 /username/guide
 
-##Meeting of 2/18/2024
+## Meeting of 2/18/2024
 
 - Nick (Min 1)
   Set up frontend user sign and and sign up page
