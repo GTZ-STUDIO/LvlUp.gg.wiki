@@ -284,3 +284,13 @@ URLS SET IN STONE: (Min 10)
   One more practice we discussed wanted to incorporate was letting other members know periodically on discord on where each one’s progress is 
 
 Next meeting tue 7pm
+
+## Meeting of 2/20/2024
+
+(Min 1 -25) Went over updates for each person
+- Nick had more updates regarding the front end and how npm install needs to be run locally before docker-compose up --build need to be run 
+- Xin fixed some bugs in the backend along with some new models for the settings feature
+- Gabriel and Thamira came up with the .yml files for the frontend and backend to get the CI pipeline up adn running 
+- latest code will be sprint 2 and most bug free code that passes CI checks will be on develop and afterwards will be pushed to the master branch 
+- (Min 26 - 45) 
+    Came up with To dos for the rest of the days till next meeting 
