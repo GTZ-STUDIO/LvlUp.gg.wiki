@@ -288,9 +288,15 @@ Next meeting tue 7pm
 ## Meeting of 2/20/2024
 
 (Min 1 -25) Went over updates for each person
-- Nick had more updates regarding the front end and how npm install needs to be run locally before docker-compose up --build need to be run 
+- Nick had more updates regarding the front end and how npm install needs to be run locally before docker-compose up --build needs to be run 
 - Xin fixed some bugs in the backend along with some new models for the settings feature
-- Gabriel and Thamira came up with the .yml files for the frontend and backend to get the CI pipeline up adn running 
-- latest code will be sprint 2 and most bug free code that passes CI checks will be on develop and afterwards will be pushed to the master branch 
+- Gabriel and Thamira came up with the .yml files for the front and backend to get the CI pipeline up adn running 
+- The latest code will be sprint 2 and most bug-free code that passes CI checks will be on develop and afterwards will be pushed to the master branch 
 - (Min 26 - 45) 
-    Came up with To dos for the rest of the days till next meeting 
+    Came up with To dos for the rest of the days till the next meeting 
+
+## Meeting of 2/22/2024
+Length 2 hours, Participants: Xin, Nick, Gabriel, 
+-- (Hour 1)Task 1: Xin and Nick helped Gabriel debug the Docker container issue and CI testing on the backend
+-- (Hour 2)Task 2: Nick helped Xin with running the docker frontend image.
+-- (Hour 2)Task 3: Xin and Nick debug the sign-in feature.
