@@ -296,7 +296,7 @@ Next meeting tue 7pm
     Came up with To dos for the rest of the days till the next meeting 
 
 ## Meeting of 2/22/2024
-Length 2 hours, Participants: Xin, Nick, Gabriel, 
--- (Hour 1)Task 1: Xin and Nick helped Gabriel debug the Docker container issue and CI testing on the backend
--- (Hour 2)Task 2: Nick helped Xin with running the docker frontend image.
--- (Hour 2)Task 3: Xin and Nick debug the sign-in feature.
+Length 2 hours, Participants: Xin, Nick, Gabriel
+- (Hour 1)Task 1: Xin and Nick helped Gabriel debug the Docker container issue and CI testing on the backend
+- (Hour 2)Task 2: Nick helped Xin with running the docker frontend image.
+- (Hour 2)Task 3: Xin and Nick debug the sign-in feature.
