@@ -300,3 +300,10 @@ Length 2 hours, Participants: Xin, Nick, Gabriel
 - (Hour 1)Task 1: Xin and Nick helped Gabriel debug the Docker container issue and CI testing on the backend
 - (Hour 2)Task 2: Nick helped Xin with running the docker frontend image.
 - (Hour 2)Task 3: Xin and Nick debug the sign-in feature.
+
+## Meeting of 2/26/2024
+Length 2 hours, Participants: All
+- Spent all time on Blog and Comment features
+- Solved the GitHub merge issue
+- Solved the Django test failure on CI
+- Branch clean up on the GitHub
