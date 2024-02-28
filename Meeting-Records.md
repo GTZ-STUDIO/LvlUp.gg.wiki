@@ -307,3 +307,14 @@ Length 2 hours, Participants: All
 - Solved the GitHub merge issue
 - Solved the Django test failure on CI
 - Branch clean up on the GitHub
+
+## Meeting of 2/27/2024
+Length 40 mins, Participation: All
+- Started off with a to do for all documentation and resources needed for submission for sprint 2
+- Updated Wiki page on how to run the program 
+- deleted some branches we did not need on GitHub
+- updated the testing template and ran a final review over everything 
+- wrote description of our unit tests 
+- merged our develop branch into our master and the CI checks all passed 
+- wrapped up with a job well done for sprint 2 and a see you in Sprint 3
+
