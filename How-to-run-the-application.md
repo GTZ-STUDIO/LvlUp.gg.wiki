@@ -5,7 +5,7 @@
 - Then, run `docker ps`, copy the container ID of the lvlipgg_backend image
 - Run `docker exec -it <back end image id> bash`
 - Run `python manage.py migrate`
-The backend is ready
+- The backend is ready
 
 ## Frontend
 - In the terminal, direct to lvlupgg_frontend directory
