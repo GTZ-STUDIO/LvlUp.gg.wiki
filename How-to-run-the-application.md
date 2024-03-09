@@ -2,7 +2,7 @@
 - Use the `git clone` command to clone the project
 - Open Docker Desktop
 - Direct to the project in the command line, and run `docker compose up --build -d` (this may take a bit of time)
-- Then, run `docker ps`, copy the container ID of the lvlipgg_backend image
+- Then, run `docker ps`, copy the container ID of the lvlupgg_backend image
 - Run `docker exec -it <back end image id> bash`
 - Run `python manage.py migrate`
 - The backend is ready
