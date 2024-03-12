@@ -318,3 +318,11 @@ Length 40 mins, Participation: All
 - merged our develop branch into our master and the CI checks all passed 
 - wrapped up with a job well done for sprint 2 and a see you in Sprint 3
 
+## Meeting of 3/5/2024
+Length 25 mins, Participation: Nick, Tam, Gabriel, Zen
+-State what everyone has done and what we are going to work on
+-Nick: Work on blog feature, view blog page
+-Tam: Work on blog feature, create blog page, explore page
+-Gabriel: Deploy on dockerHub
+-Zen: Work on blog feature, filtering blog request 
+
