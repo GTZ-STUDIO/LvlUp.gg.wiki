@@ -15,3 +15,13 @@ direction LR
 S<-->|HTTP Protocol\nAPIs|C
 end
 ```
+
+## Data Model Relationship
+```mermaid
+flowchart TD
+    A[Client/Friend] -->|Many To Many| A
+    A -->|One To Many| B[Blog]
+    A -->|One To Many| C[Comments]
+    B -->|One To Many| C[Comments]
+    A -->|Many To Many| D[Favourite] --> |Many To Many|B
+```
