@@ -335,4 +335,28 @@ Length 1h 15min, Participation : All
 - Submitted required documents for Sprint 3
 - See y'all in sprint 4
 
+## Meeting of 3/14/2024
+
+Assign Work For Sprints
+- Zen: Recommended Blogs
+- Nick: Profile Page, able to edit blogs from there
+- Xin: Help around where needed
+- Tam: Load Tests
+- Gabriel: Deployment, and Security Scanning
+
+## Meeting of 3/19/2024
+- Continue finishing the front end
+- Continue working on deployment
+- Extra details on backend
+
+## Meeting of 3/26/2024
+Planning Project Presentation
+- Get Info from members
+- Zen does video
+- Tam creates presentation
+
+## Meeting of 4/2/2024
+- Project presentation was moved
+- Discuss current works with frontend and deployment
+
 
